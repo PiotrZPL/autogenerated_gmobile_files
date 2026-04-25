@@ -1,0 +1,12 @@
+{
+  "name": "Mi 9 SE",
+  "x-res": 1080,
+  "y-res": 2340,
+  "corner-radii": [108, 108, 124, 124],
+  "cutouts": [
+    {
+      "name": "front-camera",
+      "path": "M 459,0 L 501,81 L 579,81 L 621,0 Z"
+    }
+  ]
+}

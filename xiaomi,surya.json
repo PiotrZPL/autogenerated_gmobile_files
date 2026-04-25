@@ -1,0 +1,12 @@
+{
+  "name": "POCO X3 NFC",
+  "x-res": 1080,
+  "y-res": 2400,
+  "corner-radii": [91, 91, 89, 89],
+  "cutouts": [
+    {
+      "name": "front-camera",
+      "path": "M 540,0 H 504 V 91 H 576 V 0 H 540 Z"
+    }
+  ]
+}

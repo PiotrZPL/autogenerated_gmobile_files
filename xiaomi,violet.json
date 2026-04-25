@@ -1,0 +1,12 @@
+{
+  "name": "Redmi Note 7 Pro",
+  "x-res": 1080,
+  "y-res": 2340,
+  "corner-radii": [103, 103, 103, 103],
+  "cutouts": [
+    {
+      "name": "front-camera",
+      "path": "M 460,0 L 460,80 L 620,80 L 620,0 Z"
+    }
+  ]
+}

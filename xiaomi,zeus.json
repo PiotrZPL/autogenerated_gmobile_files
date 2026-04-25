@@ -1,0 +1,12 @@
+{
+  "name": "Xiaomi 12 Pro",
+  "x-res": 1440,
+  "y-res": 3200,
+  "corner-radii": [120, 120, 111, 111],
+  "cutouts": [
+    {
+      "name": "front-camera",
+      "path": "M 758,68 a 38,38,0,0,0,-76,0 a 38,38,0,0,0,76,0"
+    }
+  ]
+}

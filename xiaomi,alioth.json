@@ -1,0 +1,12 @@
+{
+  "name": "POCO F3",
+  "x-res": 1080,
+  "y-res": 2400,
+  "corner-radii": [126, 126, 126, 126],
+  "cutouts": [
+    {
+      "name": "front-camera",
+      "path": "M 514,52 a 20,20,0,1,0,52,0 a 20,20,0,1,0,-52,0 Z"
+    }
+  ]
+}

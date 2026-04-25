@@ -1,0 +1,12 @@
+{
+  "name": "Xiaomi Pocophone F1",
+  "x-res": 1080,
+  "y-res": 2246,
+  "corner-radii": [104, 104, 11, 11],
+  "cutouts": [
+    {
+      "name": "front-camera",
+      "path": "M 270,0 L 270,86 L 810,86 L 810,0 Z"
+    }
+  ]
+}

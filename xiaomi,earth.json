@@ -1,0 +1,12 @@
+{
+  "name": "22120RN86C",
+  "x-res": 720,
+  "y-res": 1650,
+  "corner-radii": [68, 68, 68, 68],
+  "cutouts": [
+    {
+      "name": "front-camera",
+      "path": "M 360,0 H 320 V 49 H 400 V 0 H 360 Z"
+    }
+  ]
+}

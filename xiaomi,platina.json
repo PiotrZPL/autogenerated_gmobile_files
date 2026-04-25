@@ -1,0 +1,12 @@
+{
+  "name": "MI 8 Lite",
+  "x-res": 1080,
+  "y-res": 2280,
+  "corner-radii": [80, 80, 80, 80],
+  "cutouts": [
+    {
+      "name": "front-camera",
+      "path": "M 390,0 L 390,88 L 690,88 L 690,0 Z"
+    }
+  ]
+}

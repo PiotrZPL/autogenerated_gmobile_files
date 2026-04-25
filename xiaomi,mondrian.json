@@ -1,0 +1,12 @@
+{
+  "name": "POCO F5 Pro / Xiaomi Redmi K60",
+  "x-res": 1440,
+  "y-res": 3200,
+  "corner-radii": [120, 120, 120, 120],
+  "cutouts": [
+    {
+      "name": "front-camera",
+      "path": "M 720,0 H 686 V 120 H 754 V 0 H 720 Z"
+    }
+  ]
+}

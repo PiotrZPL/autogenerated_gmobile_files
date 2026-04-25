@@ -1,0 +1,12 @@
+{
+  "name": "Xiaomi 13 Pro",
+  "x-res": 1440,
+  "y-res": 3200,
+  "corner-radii": [140, 140, 140, 140],
+  "cutouts": [
+    {
+      "name": "front-camera",
+      "path": "M 678,64 M 762,64 A 42,42,0,1,0,678,64 A 42,42,0,1,0,762,64 Z"
+    }
+  ]
+}

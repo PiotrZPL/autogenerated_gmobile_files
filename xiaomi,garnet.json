@@ -1,0 +1,12 @@
+{
+  "name": "2312DRA50G",
+  "x-res": 1220,
+  "y-res": 2712,
+  "corner-radii": [110, 110, 110, 110],
+  "cutouts": [
+    {
+      "name": "front-camera",
+      "path": "M 610,0 H 578 V 104 H 642 V 0 H 610 Z"
+    }
+  ]
+}

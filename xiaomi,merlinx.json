@@ -1,0 +1,12 @@
+{
+  "name": "Redmi Note 9",
+  "x-res": 1080,
+  "y-res": 2340,
+  "corner-radii": [106, 106, 103, 103],
+  "cutouts": [
+    {
+      "name": "front-camera",
+      "path": "M 133,0 H 0 V 100 H 133 V 0 Z"
+    }
+  ]
+}

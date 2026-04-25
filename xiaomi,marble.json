@@ -1,0 +1,12 @@
+{
+  "name": "POCO F5 / Xiaomi Redmi Note 12 Turbo",
+  "x-res": 1080,
+  "y-res": 2400,
+  "corner-radii": [70, 70, 70, 70],
+  "cutouts": [
+    {
+      "name": "front-camera",
+      "path": "M 540,0 H 512 V 94 H 568 V 0 H 540 Z"
+    }
+  ]
+}

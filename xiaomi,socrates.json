@@ -1,0 +1,12 @@
+{
+  "name": "22127RK46C",
+  "x-res": 3200,
+  "y-res": 1440,
+  "corner-radii": [120, 120, 120, 120],
+  "cutouts": [
+    {
+      "name": "front-camera",
+      "path": "M 1600,0 H 1566 V 120 H 1634 V 0 H 1600 Z"
+    }
+  ]
+}

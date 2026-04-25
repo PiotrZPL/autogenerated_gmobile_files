@@ -1,0 +1,12 @@
+{
+  "name": "24069PC21G",
+  "x-res": 1220,
+  "y-res": 2712,
+  "corner-radii": [108, 108, 108, 108],
+  "cutouts": [
+    {
+      "name": "front-camera",
+      "path": "M 610,0 H 577 V 106 H 643 V 0 H 610 Z"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Xiaomi gauguin",
+  "x-res": 1080,
+  "y-res": 2400,
+  "corner-radii": [94, 94, 90, 90],
+  "cutouts": [
+    {
+      "name": "front-camera",
+      "path": "M 540,0 H 508 V 91 H 572 V 0 H 540 Z"
+    }
+  ]
+}

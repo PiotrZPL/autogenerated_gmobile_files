@@ -1,0 +1,12 @@
+{
+  "name": "M2101K7BNY",
+  "x-res": 1080,
+  "y-res": 2400,
+  "corner-radii": [90, 90, 90, 90],
+  "cutouts": [
+    {
+      "name": "front-camera",
+      "path": "M 540,0 H 503 V 93 H 577 V 0 H 540 Z"
+    }
+  ]
+}

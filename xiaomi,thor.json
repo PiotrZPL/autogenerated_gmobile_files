@@ -1,0 +1,12 @@
+{
+  "name": "Xiaomi 12S Ultra",
+  "x-res": 1440,
+  "y-res": 3200,
+  "corner-radii": [140, 140, 140, 140],
+  "cutouts": [
+    {
+      "name": "front-camera",
+      "path": "M 758,68 a 38,38,0,0,0,-76,0 a 38,38,0,0,0,76,0"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Xiaomi 11 Lite 5G NE",
+  "x-res": 1080,
+  "y-res": 2400,
+  "corner-radii": [126, 126, 126, 126],
+  "cutouts": [
+    {
+      "name": "front-camera",
+      "path": "M 131,68 a 32,32,0,0,0,-64,0 a 32,32,0,0,0,64,0"
+    }
+  ]
+}

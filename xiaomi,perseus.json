@@ -1,0 +1,6 @@
+{
+  "name": "Xiaomi MIX 3",
+  "x-res": 1080,
+  "y-res": 2340,
+  "corner-radii": [85, 85, 85, 85]
+}
